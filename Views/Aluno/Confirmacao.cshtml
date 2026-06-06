@@ -1,0 +1,15 @@
+@model CadastroAlunoMVC.Models.Aluno
+
+<h2 style="color:green;">✔ Aluno cadastrado com sucesso!</h2>
+
+<hr />
+
+<p><b>Nome:</b> @Model.Nome</p>
+<p><b>Email:</b> @Model.Email</p>
+<p><b>RA:</b> @Model.RA</p>
+<p><b>Curso:</b> @Model.Curso</p>
+<p><b>Data de Nascimento:</b> @Model.DataNascimento.ToShortDateString()</p>
+
+<hr />
+
+<a href="/Aluno/Cadastrar">Cadastrar outro aluno</a>
